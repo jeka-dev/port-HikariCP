@@ -1,0 +1,42 @@
+# Syntax : https://jeka-dev.github.io/jeka/reference/api-project/#jekaprojectdeps
+# Translated from pom.xml with 'jeka maven: migrateDeps'.
+# javassist and micrometer-core are <optional> in Maven: jeka.project.deps has no way to say so.
+
+[compile]
+org.slf4j:slf4j-api:2.0.17
+org.javassist:javassist:3.29.2-GA
+io.micrometer:micrometer-core:1.5.4
+
+[compile-only]
+org.hibernate:hibernate-core:5.4.24.Final
+    !org.jboss.logging:jboss-logging
+    !org.jboss.logging:jboss-logging-annotations
+io.dropwizard.metrics:metrics-core:3.2.5
+io.dropwizard.metrics:metrics-healthchecks:3.2.5
+io.dropwizard.metrics5:metrics-core:5.0.0-rc17
+io.prometheus:simpleclient:0.16.0
+
+[test]
+org.apache.logging.log4j:log4j-api:2.25.1
+org.apache.logging.log4j:log4j-core:2.25.1
+org.testcontainers:testcontainers-postgresql:2.0.5
+org.apache.commons:commons-compress:1.27.1
+org.apache.commons:commons-lang3:3.18.0
+org.apache.commons:commons-csv:1.12.0
+org.mockito:mockito-core:3.7.7
+    !org.hamcrest:hamcrest-core
+junit:junit:4.13.2
+# JeKa runs tests on the JUnit Platform only: JUnit 4 tests need the vintage engine (Surefire detects JUnit 4 itself)
+org.junit.vintage:junit-vintage-engine:5.13.4
+org.postgresql:postgresql:42.7.11
+simple-jndi:simple-jndi:0.11.4.1
+org.apache.logging.log4j:log4j-slf4j2-impl:2.25.1
+javax.inject:javax.inject:1
+org.apache.felix:org.apache.felix.framework:7.0.5
+org.ops4j.pax.exam:pax-exam-container-native:4.14.0
+org.ops4j.pax.exam:pax-exam-junit4:4.14.0
+org.ops4j.pax.exam:pax-exam-link-assembly:4.14.0
+org.ops4j.pax.exam:pax-exam-link-mvn:4.14.0
+org.ops4j.pax.url:pax-url-aether:2.5.4
+org.ops4j.pax.url:pax-url-reference:2.5.4
+com.h2database:h2:2.3.232
